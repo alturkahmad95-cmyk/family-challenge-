@@ -1,0 +1,14 @@
+{
+  "background_color": "#07152f",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Family Challenge",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Family Challenge",
+  "start_url": "/",
+  "theme_color": "#123d83",
+  "id": "family-challenge-game",
+  "description": "Family Challenge is a fun family quiz game \nin Arabic and English.",
+  "lang": "ar"
+}
